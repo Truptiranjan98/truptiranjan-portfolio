@@ -9,7 +9,7 @@ export const PROFILE = {
   role: "Full-stack Java developer",
   stackItems: ["Spring Boot", "Kafka", "React", "AWS"],
   location: "Pune, Maharashtra",
-  company: "Canary TechSys",
+  company: "Softalk Technologies Limited",
   education: "B.Tech, Government College of Engineering, Keonjhar",
   /* Career start — the live experience clock counts up from this instant. */
   careerStart: "2022-05-02T09:30:00+05:30",

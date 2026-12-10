@@ -104,7 +104,7 @@ export const PROJECTS = [
   },
   {
     title: "JSwitcher",
-    org: "Canary TechSys · client work",
+    org: "Softalk Technologies Limited · client work",
     personal: false,
     blurb:
       "Recruitment platform built as microservices — a recruiter/candidate profile service and an interview service handling scheduling, rescheduling and status transitions with notification triggers.",
@@ -112,7 +112,7 @@ export const PROJECTS = [
   },
   {
     title: "NioTracker",
-    org: "Canary TechSys · client work",
+    org: "Softalk Technologies Limited · client work",
     personal: false,
     blurb:
       "Issue-tracking system covering the full raise-to-resolve workflow, plus an admin console for assignment and reporting. Server-side pagination and indexing keep listings fast as ticket volume grows.",
@@ -120,7 +120,7 @@ export const PROJECTS = [
   },
   {
     title: "NioManager",
-    org: "Canary TechSys · lead developer",
+    org: "Softalk Technologies Limited · lead developer",
     personal: false,
     blurb:
       "Admin platform for organisational data and operational workflows. Designed and shipped 15+ REST APIs with JWT auth and role-based access for administrators and operators.",
@@ -128,7 +128,7 @@ export const PROJECTS = [
   },
   {
     title: "NioJobs",
-    org: "Canary TechSys · client work",
+    org: "Softalk Technologies Limited · client work",
     personal: false,
     blurb:
       "Job portal covering postings, candidate profiles, resume upload and application tracking. Delivered roughly 90% of the frontend for the first production release.",
@@ -136,7 +136,7 @@ export const PROJECTS = [
   },
   {
     title: "Nioscaler",
-    org: "Canary TechSys · client work",
+    org: "Softalk Technologies Limited · client work",
     personal: false,
     blurb:
       "Cloud wiki for distributed teams — a Markdown editor with version history, tagging and collaborative authoring, deployed on AWS.",
