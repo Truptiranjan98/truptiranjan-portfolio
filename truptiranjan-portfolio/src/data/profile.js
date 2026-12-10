@@ -12,7 +12,7 @@ export const PROFILE = {
   company: "Softalk Technologies Limited",
   education: "B.Tech, Government College of Engineering, Keonjhar",
   /* Career start — the live experience clock counts up from this instant. */
-  careerStart: "2022-05-02T09:30:00+05:30",
+  careerStart: "2022-08-02T09:30:00+05:30",
   pitch:
     "I build backend systems that have to stay up: event-driven services for a bank's credit card platform, admin and recruitment products, and the React frontends that sit on top of them.",
 };
