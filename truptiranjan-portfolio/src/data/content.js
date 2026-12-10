@@ -209,7 +209,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    when: "May 2022 — Nov 2022",
+    when: "Augest 2022 — Nov 2022",
     title: "Nioscaler — team wiki platform",
     points: [
       "Contributed to a Markdown editor with real-time collaboration and version history.",

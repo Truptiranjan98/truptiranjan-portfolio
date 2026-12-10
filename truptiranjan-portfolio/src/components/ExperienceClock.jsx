@@ -33,7 +33,7 @@ export default function ExperienceClock() {
           unusable. The static headline above already carries the meaning. */}
       <p className="clock-tail" aria-live="off">
         {pad(hours)}<i>:</i>{pad(minutes)}<i>:</i>{pad(seconds)}
-        <span className="clock-since">since May 2022</span>
+        <span className="clock-since">since Augest 2022</span>
       </p>
     </div>
   );

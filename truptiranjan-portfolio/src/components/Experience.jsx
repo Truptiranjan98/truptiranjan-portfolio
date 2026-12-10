@@ -11,7 +11,7 @@ export default function Experience() {
 
         <div className="employer rv">
           <h3>{PROFILE.company}</h3>
-          <span>Full-Stack Java Developer · Pune, India · May 2022 — Present</span>
+          <span>Full-Stack Java Developer · Pune, India · Augest 2022 — Present</span>
         </div>
 
         {/* Numbered markers would be wrong here — this is a timeline, so the
